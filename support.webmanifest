@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "Oilgate Support",
+  "short_name": "Support",
+  "description": "Oilgate Support",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0E1C2B",
+  "theme_color": "#0E1C2B",
+  "icons": [
+    {
+      "src": "/brand/favicons/support-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/favicons/support-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/favicons/support-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
